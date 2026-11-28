@@ -1,14 +1,6 @@
 name: Likes des amis Hevy
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - .github/workflows/amis-hevy.yml
-      - friends_bot.py
-      - social_bot.py
-      - audit_unfollows.py
-      - tests/**
   workflow_dispatch:
     inputs:
       mode:
@@ -21,9 +13,6 @@ on:
           - liker
           - controler
           - automatique
-  schedule:
-    - cron: '23 * * * *'
-
 permissions:
   contents: read
 
