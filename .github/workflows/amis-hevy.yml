@@ -13,8 +13,6 @@ on:
           - liker
           - controler
           - automatique
-  schedule:
-    - cron: '23 */2 * * *'
 
 permissions:
   contents: read
